@@ -1,0 +1,1 @@
+pbpaste > notes/cheatsheet.md
